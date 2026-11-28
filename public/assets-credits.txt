@@ -1,0 +1,28 @@
+Global Icon website assets
+
+Hero video
+Title: Futuristic Sci-Fi Abstract Neural Network Animation
+Author: Nicola Narracci
+Source: https://www.pexels.com/video/futuristic-sci-fi-abstract-neural-network-animation-30739786/
+File: public/video/hero.mp4 (Pexels file 13149459_1920_1080_30fps.mp4)
+License: Pexels License. Free to use, including commercial use. Attribution is not required.
+https://www.pexels.com/license/
+
+Hero poster
+Still downloaded from the same Pexels video page.
+File: public/video/hero-poster.jpg
+License: Pexels License.
+
+Google Play badge
+Source: https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png
+File: public/badges/google-play.png
+Use: official badge artwork, unmodified, linking only to the AP Live Play Store listing.
+Guidelines: https://play.google.com/intl/en_us/badges/
+
+Other visuals
+Interface mockups, the globe, neural diagrams, silhouettes, and icons are original graphics
+created for this website or drawn from Lucide (ISC License). They are not screenshots of AP Live
+and not third-party brand artwork.
+
+Contact form
+No email provider is configured. Submissions stay in the browser and are not delivered.
