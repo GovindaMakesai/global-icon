@@ -30,18 +30,20 @@ export function Footer() {
 
         <div className="mt-8 flex flex-wrap gap-3" aria-label="Social media">
           {[
-            ["LinkedIn", socialLinks.linkedin],
-            ["Facebook", socialLinks.facebook],
-            ["Instagram", socialLinks.instagram],
-          ].map(([label, href]) => (
+            { label: "LinkedIn", href: socialLinks.linkedin, network: "linkedin" },
+            { label: "Facebook", href: socialLinks.facebook, network: "facebook" },
+            { label: "Instagram", href: socialLinks.instagram, network: "instagram" },
+          ].map(({ label, href, network }) => (
             <a
               key={label}
               href={href}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full border border-white/15 px-4 py-2 text-sm text-white/75 transition hover:border-white/35 hover:text-white"
+              aria-label={label}
+              title={label}
+              className="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-white/75 transition hover:border-white/35 hover:bg-white/10 hover:text-white"
             >
-              {label}
+              <SocialIcon network={network} />
             </a>
           ))}
         </div>
@@ -68,5 +70,29 @@ export function Footer() {
         </p>
       </div>
     </footer>
+  );
+}
+
+function SocialIcon({ network }: { network: string }) {
+  if (network === "linkedin") {
+    return (
+      <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current" aria-hidden="true">
+        <path d="M5.2 3.5A2.2 2.2 0 1 1 5.2 8a2.2 2.2 0 0 1 0-4.5ZM3.4 9.7h3.6V21H3.4V9.7Zm5.8 0h3.5v1.55h.05c.49-.92 1.68-1.89 3.46-1.89 3.7 0 4.38 2.44 4.38 5.61V21h-3.6v-5.36c0-1.28-.02-2.93-1.79-2.93-1.79 0-2.06 1.39-2.06 2.84V21H9.2V9.7Z" />
+      </svg>
+    );
+  }
+  if (network === "facebook") {
+    return (
+      <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current" aria-hidden="true">
+        <path d="M14.2 8.2V6.7c0-.72.48-.89.82-.89h2.08V2.4L14.24 2.4c-3.18 0-3.91 2.38-3.91 3.91v1.89H8.1v3.31h2.23V21h3.87v-9.49h2.61l.34-3.31H14.2Z" />
+      </svg>
+    );
+  }
+  return (
+    <svg viewBox="0 0 24 24" className="h-5 w-5 fill-none stroke-current" strokeWidth="1.8" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+    </svg>
   );
 }

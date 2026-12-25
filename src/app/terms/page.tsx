@@ -23,7 +23,7 @@ export default function TermsPage() {
         products.
       </p>
       <p>
-        The 90% social-impact statement and the 10 billion valuation statement are founding
+        The 90% social-impact statement and the 10 million valuation statement are founding
         intentions. They are not financial reports, completed donations, or proof that a valuation
         or ownership change has happened.
       </p>

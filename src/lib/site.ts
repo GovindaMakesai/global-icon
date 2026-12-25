@@ -49,7 +49,6 @@ export const brands = [
   "Seba Class 10",
   "AP Media",
   "Awaaz India Reality Show",
-  "Vone",
 ] as const;
 
 export const serviceOffers = [
@@ -254,10 +253,10 @@ export const impactCommitment = {
 } as const;
 
 export const valuationVision = {
-  figure: "10B",
-  headline: "10 Billion. One Extraordinary Promise.",
+  figure: "10M",
+  headline: "10 Million. One Extraordinary Promise.",
   statement:
-    "When Global Icon reaches its envisioned valuation milestone of 10 billion, we aspire to make the company dedicated to the people and the communities it was built to serve.",
+    "When Global Icon reaches its envisioned valuation milestone of 10 million, we aspire to make the company dedicated to the people and the communities it was built to serve.",
   caveat:
     "This is a long-term founding vision for social ownership and public benefit. The company is not claiming that this valuation has been reached, and nothing on this page means legal ownership has transferred.",
   close: "Success means more when humanity grows with it.",
