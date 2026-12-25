@@ -211,6 +211,14 @@ export function Loader() {
       aria-live="polite"
     >
       <div className="w-56 text-center">
+        <Image
+          src="/brand/logo-mark.png"
+          alt="Global Icon"
+          width={80}
+          height={80}
+          priority
+          className="mx-auto mb-5 h-20 w-20 rounded-2xl object-cover shadow-[0_0_36px_rgba(126,231,255,0.18)]"
+        />
         <p className="text-xs tracking-[0.32em] text-azure uppercase">Global Icon</p>
         <p className="mt-3 text-lg font-medium">Muqaddas Technology</p>
         <div className="mt-6 h-px overflow-hidden bg-white/10">
