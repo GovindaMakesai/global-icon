@@ -23,13 +23,19 @@ export function PortfolioGallery() {
   return (
     <div className="mt-14">
       <h3 className="mb-5 text-2xl font-medium tracking-tight">Inside Global Icon</h3>
-      <div className="columns-1 gap-4 sm:columns-2 lg:columns-3">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {gallery.map((item) => (
           <figure
             key={item.src}
-            className="mb-4 break-inside-avoid overflow-hidden rounded-3xl border border-[#101624]/10 bg-white shadow-[0_12px_35px_rgba(16,22,36,0.06)]"
+            className="aspect-[4/3] overflow-hidden rounded-3xl border border-[#101624]/10 bg-white p-2 shadow-[0_12px_35px_rgba(16,22,36,0.06)]"
           >
-            <Image src={item.src} alt={item.alt} width={1200} height={800} className="h-auto w-full" />
+            <Image
+              src={item.src}
+              alt={item.alt}
+              width={1200}
+              height={800}
+              className="h-full w-full rounded-[1.25rem] object-contain"
+            />
           </figure>
         ))}
       </div>
