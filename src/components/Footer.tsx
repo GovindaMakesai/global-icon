@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { company, navLinks } from "@/lib/site";
+import { company, navLinks, socialLinks, WHATSAPP_DISPLAY, WHATSAPP_URL } from "@/lib/site";
 
 export function Footer() {
   return (
@@ -28,6 +28,24 @@ export function Footer() {
           ))}
         </nav>
 
+        <div className="mt-8 flex flex-wrap gap-3" aria-label="Social media">
+          {[
+            ["LinkedIn", socialLinks.linkedin],
+            ["Facebook", socialLinks.facebook],
+            ["Instagram", socialLinks.instagram],
+          ].map(([label, href]) => (
+            <a
+              key={label}
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-white/15 px-4 py-2 text-sm text-white/75 transition hover:border-white/35 hover:text-white"
+            >
+              {label}
+            </a>
+          ))}
+        </div>
+
         <div className="mt-12 flex flex-col gap-4 border-t border-white/10 pt-6 text-sm text-white/60 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {company.copyrightYear} {company.legalName}. All rights reserved.
@@ -41,9 +59,12 @@ export function Footer() {
             </Link>
           </div>
         </div>
-        <p className="mt-4 max-w-2xl text-xs leading-relaxed text-white/45">
-          Contact details, a registered address, and social profiles are shown only when a
-          verified public record is configured for this website. None are published here yet.
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-white/60">
+          {company.office}
+          <br />
+          <a href={WHATSAPP_URL} className="text-white hover:underline" target="_blank" rel="noopener noreferrer">
+            WhatsApp {WHATSAPP_DISPLAY}
+          </a>
         </p>
       </div>
     </footer>

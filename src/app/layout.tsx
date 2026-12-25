@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans, Instrument_Serif } from "next/font/google";
 import { Suspense } from "react";
 import "./globals.css";
 import { Footer } from "@/components/Footer";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { Loader, Navbar, ScrollProgress } from "@/components/Chrome";
 import { organizationJsonLd } from "@/lib/site";
 import { getSiteUrl } from "@/lib/site-url";
@@ -83,6 +84,7 @@ export default function RootLayout({
         </Suspense>
         <main id="content">{children}</main>
         <Footer />
+        <WhatsAppButton />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: json }} />
       </body>
     </html>

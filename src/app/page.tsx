@@ -12,11 +12,14 @@ import { MuqaddasAI } from "@/components/MuqaddasAI";
 import { Portfolio } from "@/components/Portfolio";
 import { SocialImpact } from "@/components/SocialImpact";
 import { Valuation } from "@/components/Valuation";
+import { Ecosystem } from "@/components/Ecosystem";
 
 export default function HomePage() {
   return (
     <>
       <Hero />
+      <Portfolio />
+      <Ecosystem />
       <About />
       <Innovation />
       <GyanMind />
@@ -26,7 +29,6 @@ export default function HomePage() {
       <APLive />
       <SocialImpact />
       <Valuation />
-      <Portfolio />
       <BusinessModel />
       <Mission />
       <Contact />

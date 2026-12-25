@@ -178,6 +178,24 @@ body {
   animation: gift 4.5s ease-in-out infinite;
 }
 
+.ecosystem-stage {
+  perspective: 1200px;
+}
+
+.ecosystem-core {
+  transform-style: preserve-3d;
+  transform: rotateX(4deg) rotateY(-7deg);
+  animation: ecosystem-core 7s ease-in-out infinite;
+  backdrop-filter: blur(18px);
+}
+
+.ecosystem-orbit {
+  background:
+    radial-gradient(circle at 50% 50%, transparent 0 18%, rgba(255,255,255,.09) 18.2% 18.5%, transparent 18.7%),
+    radial-gradient(circle at 50% 50%, transparent 0 34%, rgba(255,255,255,.06) 34.2% 34.5%, transparent 34.7%);
+  animation: spin 34s linear infinite;
+}
+
 .globe-spin {
   transform-origin: 200px 200px;
   animation: spin 48s linear infinite;
@@ -246,6 +264,16 @@ body {
   }
 }
 
+@keyframes ecosystem-core {
+  0%,
+  100% {
+    transform: rotateX(4deg) rotateY(-7deg) translateY(0);
+  }
+  50% {
+    transform: rotateX(-3deg) rotateY(7deg) translateY(-8px);
+  }
+}
+
 @keyframes spin {
   to {
     transform: rotate(360deg);
@@ -270,6 +298,66 @@ body {
 .loader-line {
   transform-origin: left center;
   animation: loader-line 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.wa-float {
+  position: fixed;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 65;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  height: 3.5rem;
+  width: 3.5rem;
+  padding: 0 0.7rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #25d366;
+  color: #063218;
+  box-shadow: 0 14px 36px rgba(37, 211, 102, 0.38);
+  animation: wa-pulse 2.6s ease-in-out infinite;
+  transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1), transform 0.25s ease;
+}
+
+.wa-label {
+  display: grid;
+  max-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  opacity: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.15;
+  transition: max-width 0.35s ease, opacity 0.25s ease;
+}
+
+.wa-label strong {
+  font-weight: 650;
+  letter-spacing: 0.01em;
+}
+
+.wa-float:hover,
+.wa-float:focus-visible {
+  width: 15.5rem;
+  animation: none;
+  transform: translateY(-3px);
+}
+
+.wa-float:hover .wa-label,
+.wa-float:focus-visible .wa-label {
+  max-width: 11rem;
+  opacity: 1;
+}
+
+@keyframes wa-pulse {
+  0%,
+  100% {
+    box-shadow: 0 14px 36px rgba(37, 211, 102, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(37, 211, 102, 0.16), 0 14px 36px rgba(37, 211, 102, 0.4);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

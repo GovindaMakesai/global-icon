@@ -1,22 +1,67 @@
 export const PLAY_STORE_URL =
   "https://play.google.com/store/apps/details?id=com.apservices.app";
 
+export const WHATSAPP_NUMBER = "917638082406";
+export const WHATSAPP_DISPLAY = "+91 7638 082 406";
+export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
+
+export const socialLinks = {
+  linkedin: "https://www.linkedin.com/in/global-icon-39264b412",
+  facebook: "https://www.facebook.com/share/1eJgrbYkDE/",
+  instagram: "https://www.instagram.com/reel/Dc35WEIOY24/",
+} as const;
+
 export const company = {
   legalName: "Global Icon Private Limited",
   brand: "Muqaddas Technology",
   tagline: "Building Intelligence. Empowering Humanity.",
   altTagline: "Technology for Everyone. Knowledge Without Borders.",
   copyrightYear: 2026,
+  founded: "2025",
+  incorporated: "12 April 2025",
+  office: "GHY Sixmile, Tezpur, Sonitpur, Assam 784506, India",
+  websites: ["https://globalicon.tech", "https://www.apservices.in"],
+  whatsapp: WHATSAPP_DISPLAY,
+  gstin: "18AAMCG9939M1ZK",
+  udyam: "AS-25-0041649",
+  pan: "AAMCG9939M",
+  tan: "SHLG04368A",
+  dpiit: "DIPP2435064",
+  dpiitValidUntil: "12 April 2036",
 } as const;
 
 export const navLinks = [
   { hrefId: "about", label: "About Us" },
+  { hrefId: "services", label: "AP Services" },
+  { hrefId: "ecosystem", label: "Ecosystem" },
   { hrefId: "innovation", label: "Innovation" },
   { hrefId: "gyan-mind", label: "Gyan Mind" },
-  { hrefId: "muqaddas-ai", label: "Muqaddas AI" },
   { hrefId: "ap-live", label: "AP Live" },
   { hrefId: "vision", label: "Our Vision" },
   { hrefId: "contact", label: "Contact" },
+] as const;
+
+export const brands = [
+  "AP Services",
+  "Muqaddas Technology",
+  "Gyan Mind",
+  "Gyan Sultanat",
+  "Seba Class 10",
+  "AP Media",
+  "Awaaz India Reality Show",
+  "Vone",
+] as const;
+
+export const serviceOffers = [
+  "Electrical wiring and maintenance",
+  "Furniture repair",
+  "AC service and repair",
+  "Men’s haircut and women’s beauty",
+  "Deep cleaning and plumbing repair",
+  "Websites and web applications",
+  "SEO, Google and Meta advertising",
+  "Social, WhatsApp and email marketing",
+  "Graphic design, video editing and e-commerce setup",
 ] as const;
 
 export const hero = {
@@ -226,111 +271,6 @@ export const socialImpact = {
   vision:
     "Global Icon believes that technology should not only create economic value but also create meaningful opportunities for people who need them most.",
 } as const;
-
-export type ProjectStatus =
-  | "Active platform"
-  | "In development"
-  | "Selected engineering work";
-
-export const projects: {
-  name: string;
-  status: ProjectStatus;
-  summary: string;
-  href?: string;
-}[] = [
-  {
-    name: "AP Live Service",
-    status: "Active platform",
-    summary:
-      "Live social entertainment platform for real-time rooms, social connection, and interactive experiences. Available on Google Play.",
-    href: PLAY_STORE_URL,
-  },
-  {
-    name: "Job-Seeker",
-    status: "In development",
-    summary:
-      "Job discovery, profile matching, application tracking, and recruiter communication. Still in development, and not released as a public product here.",
-  },
-  {
-    name: "GMB Center",
-    status: "Selected engineering work",
-    summary:
-      "Google Business Profile integration and business management capabilities.",
-  },
-  {
-    name: "Influsway",
-    status: "Selected engineering work",
-    summary: "Influencer–business marketplace.",
-  },
-  {
-    name: "Diesel Duniya",
-    status: "Selected engineering work",
-    summary:
-      "MERN-stack dashboard with production users. This site does not publish user counts.",
-  },
-  {
-    name: "Zuhal.io",
-    status: "Selected engineering work",
-    summary: "Email validation and intelligence SaaS.",
-  },
-  {
-    name: "Shopify migrations",
-    status: "Selected engineering work",
-    summary:
-      "Storefront migration and customization for lespetits.in, bazaarbylp.com, and rhinotech.co.in.",
-  },
-  {
-    name: "Further selected work",
-    status: "Selected engineering work",
-    summary:
-      "Celebration Bakers, AIOSell, AE Technologies, and Energy World. Listed as engineering experience, without unpublished case-study claims.",
-  },
-];
-
-export const capabilities = [
-  {
-    id: "frontend",
-    label: "Frontend",
-    items: ["React", "Next.js", "React Native", "Expo"],
-    note: "Interfaces for web products and mobile applications.",
-  },
-  {
-    id: "backend",
-    label: "Backend",
-    items: ["Node.js", "Express", "Laravel", "Python"],
-    note: "Application services and server-side product engineering.",
-  },
-  {
-    id: "data",
-    label: "Database",
-    items: ["PostgreSQL", "MongoDB", "MySQL", "Redis"],
-    note: "Relational, document, and in-memory data stores.",
-  },
-  {
-    id: "realtime",
-    label: "Real-Time",
-    items: ["WebSockets", "Socket.io", "Agora", "WebRTC"],
-    note: "Live communication infrastructure used in real-time products.",
-  },
-  {
-    id: "integrations",
-    label: "Integrations",
-    items: [
-      "Meta Graph API",
-      "Google APIs",
-      "Firebase",
-      "Payment gateways",
-      "OAuth",
-    ],
-    note: "External platforms connected where a product needs them.",
-  },
-  {
-    id: "ai",
-    label: "AI",
-    items: ["AI-assisted development", "Intelligent product engineering"],
-    note: "How we build. This is not a claim of a released foundation model.",
-  },
-] as const;
 
 export const businessModel = {
   eyebrow: "10 — Sustainability",

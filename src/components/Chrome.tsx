@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { company, navLinks, PLAY_STORE_URL } from "@/lib/site";
 
@@ -97,8 +98,8 @@ export function Navbar() {
     >
       <div className="shell flex h-20 items-center justify-between gap-4">
         <a href={linkFor("top", onHome)} className="group flex min-w-0 items-center gap-3">
-          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/20 bg-white/5 text-[11px] font-bold tracking-tight transition duration-300 group-hover:border-[#7ee7ff]/70 group-hover:shadow-[0_0_28px_rgba(126,231,255,0.35)]">
-            GI
+          <span className="grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-full border border-white/20 bg-black transition duration-300 group-hover:border-[#7ee7ff]/70 group-hover:shadow-[0_0_28px_rgba(126,231,255,0.35)]">
+            <Image src="/brand/logo-mark.png" alt="" width={44} height={44} className="h-11 w-11 object-cover" />
           </span>
           <span className="min-w-0">
             <span className="block truncate text-sm font-semibold tracking-tight">
