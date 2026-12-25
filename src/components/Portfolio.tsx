@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { brands, company, serviceOffers } from "@/lib/site";
+import { company, serviceOffers } from "@/lib/site";
 import { Reveal, SectionHeading } from "@/components/ui";
 
 const gallery = [
@@ -82,17 +82,6 @@ export function Portfolio() {
               </span>
             ))}
           </p>
-        </div>
-
-        <div className="mt-14">
-          <h3 className="text-2xl font-medium tracking-tight">Brands under Global Icon</h3>
-          <ul className="mt-5 flex flex-wrap gap-2">
-            {brands.map((brand) => (
-              <li key={brand} className="rounded-full bg-[#101624] px-4 py-2 text-sm text-white">
-                {brand}
-              </li>
-            ))}
-          </ul>
         </div>
 
         <div className="mt-14 columns-1 gap-4 sm:columns-2">

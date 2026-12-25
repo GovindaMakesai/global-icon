@@ -13,11 +13,13 @@ import { Portfolio } from "@/components/Portfolio";
 import { SocialImpact } from "@/components/SocialImpact";
 import { Valuation } from "@/components/Valuation";
 import { Ecosystem } from "@/components/Ecosystem";
+import { Brands } from "@/components/Brands";
 
 export default function HomePage() {
   return (
     <>
       <Hero />
+      <Brands />
       <Portfolio />
       <Ecosystem />
       <About />

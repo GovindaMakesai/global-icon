@@ -32,6 +32,7 @@ export const company = {
 
 export const navLinks = [
   { hrefId: "about", label: "About Us" },
+  { hrefId: "brands", label: "Brands" },
   { hrefId: "services", label: "AP Services" },
   { hrefId: "ecosystem", label: "Ecosystem" },
   { hrefId: "innovation", label: "Innovation" },
