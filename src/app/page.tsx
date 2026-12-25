@@ -19,9 +19,9 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <Ecosystem />
       <Brands />
       <Portfolio />
-      <Ecosystem />
       <About />
       <Innovation />
       <GyanMind />

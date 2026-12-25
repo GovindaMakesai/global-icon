@@ -191,8 +191,8 @@ body {
 
 .ecosystem-orbit {
   background:
-    radial-gradient(circle at 50% 50%, transparent 0 18%, rgba(255,255,255,.09) 18.2% 18.5%, transparent 18.7%),
-    radial-gradient(circle at 50% 50%, transparent 0 34%, rgba(255,255,255,.06) 34.2% 34.5%, transparent 34.7%);
+    radial-gradient(circle at 50% 50%, transparent 0 18%, rgba(16,22,36,.08) 18.2% 18.5%, transparent 18.7%),
+    radial-gradient(circle at 50% 50%, transparent 0 34%, rgba(16,22,36,.05) 34.2% 34.5%, transparent 34.7%);
   animation: spin 34s linear infinite;
 }
 

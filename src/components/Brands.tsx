@@ -15,7 +15,7 @@ export function Brands() {
         <Reveal>
           <SectionHeading
             id="brands-title"
-            eyebrow="02 — Portfolio"
+            eyebrow="03 — Portfolio"
             title="Brands under Global Icon."
             description="A connected family of services, products, education, media, and community platforms."
             tone="light"

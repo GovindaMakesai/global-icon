@@ -11,6 +11,7 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 import { Reveal, SectionHeading } from "@/components/ui";
+import { PortfolioGallery } from "@/components/PortfolioGallery";
 
 const modules = [
   {
@@ -86,22 +87,23 @@ export function Ecosystem() {
   return (
     <section
       id="ecosystem"
-      className="scroll-mt-24 overflow-hidden bg-[#070914] py-24 sm:py-32"
+      className="scroll-mt-24 overflow-hidden bg-[#f4f6fb] py-24 text-[#101624] sm:py-32"
       aria-labelledby="ecosystem-title"
     >
       <div className="shell">
         <Reveal>
           <SectionHeading
             id="ecosystem-title"
-            eyebrow="03 — Ecosystem"
+            eyebrow="02 — Ecosystem"
             title="One connected ecosystem. Four focused engines."
             description="Explore the platforms being developed across live engagement, learning, shared intelligence, and trusted knowledge."
+            tone="light"
           />
         </Reveal>
 
         <Reveal delay={0.08} className="mt-10">
           <div
-            className="grid gap-2 rounded-[24px] border border-white/10 bg-white/[0.035] p-2 sm:grid-cols-4"
+            className="grid gap-2 rounded-[24px] border border-[#101624]/10 bg-white/70 p-2 sm:grid-cols-4"
             role="tablist"
             aria-label="Ecosystem modules"
           >
@@ -118,8 +120,8 @@ export function Ecosystem() {
                   onClick={() => setActive(index)}
                   className={`flex min-h-14 items-center gap-3 rounded-2xl px-4 text-left text-sm font-semibold transition ${
                     on
-                      ? "bg-white text-[#101624] shadow-[0_12px_35px_rgba(0,0,0,0.24)]"
-                      : "text-white/65 hover:bg-white/8 hover:text-white"
+                      ? "bg-[#101624] text-white shadow-[0_12px_35px_rgba(16,22,36,0.18)]"
+                      : "text-[#45516a] hover:bg-[#101624]/5 hover:text-[#101624]"
                   }`}
                 >
                   <TabIcon className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -135,33 +137,33 @@ export function Ecosystem() {
             className="mt-5 grid gap-5 lg:grid-cols-[0.82fr_1.18fr]"
             style={{ perspective: "1400px" }}
           >
-            <div className="ecosystem-stage relative min-h-[390px] overflow-hidden rounded-[32px] border border-white/10 bg-[#0b0d19] p-6 sm:p-8">
-              <div className={`absolute inset-0 bg-gradient-to-br ${module.accent} opacity-[0.13]`} />
+            <div className="ecosystem-stage relative min-h-[390px] overflow-hidden rounded-[32px] border border-[#101624]/10 bg-white p-6 shadow-[0_18px_50px_rgba(16,22,36,0.06)] sm:p-8">
+              <div className={`absolute inset-0 bg-gradient-to-br ${module.accent} opacity-[0.19]`} />
               <div className="ecosystem-orbit absolute inset-0" aria-hidden="true" />
               <div className="relative z-10 flex h-full flex-col justify-between">
                 <div className="flex items-center justify-between">
-                  <span className="rounded-full border border-white/15 bg-black/20 px-3 py-1.5 text-[10px] font-semibold tracking-[0.18em] text-white/75 uppercase">
+                  <span className="rounded-full border border-[#101624]/10 bg-white/80 px-3 py-1.5 text-[10px] font-semibold tracking-[0.18em] text-[#45516a] uppercase">
                     {module.label}
                   </span>
-                  <Sparkles className="h-5 w-5 text-white/60" aria-hidden="true" />
+                  <Sparkles className="h-5 w-5 text-[#52617d]" aria-hidden="true" />
                 </div>
 
-                <div className="ecosystem-core mx-auto grid h-44 w-44 place-items-center rounded-[44px] border border-white/20 bg-white/[0.09] shadow-[0_35px_90px_rgba(0,0,0,0.38)] sm:h-52 sm:w-52">
+                <div className="ecosystem-core mx-auto grid h-44 w-44 place-items-center rounded-[44px] border border-white/80 bg-white/75 text-[#101624] shadow-[0_35px_90px_rgba(16,22,36,0.16)] sm:h-52 sm:w-52">
                   <div className="text-center">
-                    <Icon className="mx-auto h-12 w-12 text-white" strokeWidth={1.35} aria-hidden="true" />
+                    <Icon className="mx-auto h-12 w-12 text-[#1d4f86]" strokeWidth={1.35} aria-hidden="true" />
                     <p className="mt-4 text-sm font-semibold tracking-wide">{module.tab}</p>
                   </div>
                 </div>
 
-                <div className="flex items-center gap-2 text-xs text-white/55">
+                <div className="flex items-center gap-2 text-xs text-[#52617d]">
                   <span className="h-2 w-2 rounded-full bg-[#7ee7a8] shadow-[0_0_12px_#7ee7a8]" />
                   Ecosystem module
                 </div>
               </div>
             </div>
 
-            <article className="glass-card rounded-[32px] p-6 sm:p-8">
-              <p className="text-xs tracking-[0.22em] text-lagoon uppercase">{module.title}</p>
+            <article className="rounded-[32px] border border-[#101624]/10 bg-white p-6 shadow-[0_18px_50px_rgba(16,22,36,0.06)] sm:p-8">
+              <p className="text-xs tracking-[0.22em] text-[#3c5f98] uppercase">{module.title}</p>
               <h3 className="mt-4 max-w-xl text-3xl font-medium leading-tight tracking-tight sm:text-4xl">
                 {module.overview}
               </h3>
@@ -172,6 +174,9 @@ export function Ecosystem() {
               </div>
             </article>
           </div>
+        </Reveal>
+        <Reveal delay={0.12}>
+          <PortfolioGallery />
         </Reveal>
       </div>
     </section>
@@ -188,13 +193,13 @@ function InfoRow({
   text: string;
 }) {
   return (
-    <div className="grid grid-cols-[44px_1fr] gap-3 rounded-2xl border border-white/10 bg-white/[0.035] p-4">
-      <span className="grid h-10 w-10 place-items-center rounded-xl bg-white/8 text-lagoon">
+    <div className="grid grid-cols-[44px_1fr] gap-3 rounded-2xl border border-[#101624]/10 bg-[#f7f9fc] p-4">
+      <span className="grid h-10 w-10 place-items-center rounded-xl bg-[#e7edf7] text-[#1d4f86]">
         <Icon className="h-4 w-4" aria-hidden="true" />
       </span>
       <div>
-        <p className="text-xs font-semibold tracking-[0.12em] text-white/55 uppercase">{title}</p>
-        <p className="mt-1.5 text-sm leading-relaxed text-mist">{text}</p>
+        <p className="text-xs font-semibold tracking-[0.12em] text-[#52617d] uppercase">{title}</p>
+        <p className="mt-1.5 text-sm leading-relaxed text-[#34415b]">{text}</p>
       </div>
     </div>
   );

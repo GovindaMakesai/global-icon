@@ -32,9 +32,9 @@ export const company = {
 
 export const navLinks = [
   { hrefId: "about", label: "About Us" },
+  { hrefId: "ecosystem", label: "Ecosystem" },
   { hrefId: "brands", label: "Brands" },
   { hrefId: "services", label: "AP Services" },
-  { hrefId: "ecosystem", label: "Ecosystem" },
   { hrefId: "innovation", label: "Innovation" },
   { hrefId: "gyan-mind", label: "Gyan Mind" },
   { hrefId: "ap-live", label: "AP Live" },
