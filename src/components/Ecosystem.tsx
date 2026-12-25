@@ -92,6 +92,10 @@ export function Ecosystem() {
     >
       <div className="shell">
         <Reveal>
+          <PortfolioGallery />
+        </Reveal>
+
+        <Reveal>
           <SectionHeading
             id="ecosystem-title"
             eyebrow="02 — Ecosystem"
@@ -174,9 +178,6 @@ export function Ecosystem() {
               </div>
             </article>
           </div>
-        </Reveal>
-        <Reveal delay={0.12}>
-          <PortfolioGallery />
         </Reveal>
       </div>
     </section>
